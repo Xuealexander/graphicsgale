@@ -75,3 +75,4 @@ File > Export > Frames writes each frame to its own file using a numbered suffix
 Graphicsgale is a product of HUMANBALANCE Ltd. Windows is a trademark of Microsoft Corporation. Aseprite and Photoshop are trademarks of their respective owners. File format names are used for identification only.
 
 <!-- m:45a2626b8b -->
+
